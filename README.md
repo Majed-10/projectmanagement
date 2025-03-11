@@ -200,3 +200,4 @@ As we offer a paid version of Eigenfocus, we don't think it's fair to accept cod
 
 ## License
 We're a free self-hosted project that you can use but we're not open source. Check our [License](LICENSE).
+# projectmanagement
