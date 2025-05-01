@@ -57,7 +57,7 @@ group :test do
   gem "capybara", "~> 3.40"
   gem "database_cleaner"
   gem "factory_bot_rails", "~> 6.4"
-  gem "rspec-rails", "~> 7.1"
+  gem "rspec-rails", "~> 8.0"
   gem "selenium-webdriver", "4.29.1"
   gem "timecop"
   gem "webmock"
